@@ -1,5 +1,6 @@
 // playground.js: practice functions and objects.
 // show() prints a result on the page and in the Console.
+
 const out = document.querySelector("#out");
  
 function show(label, value) {
@@ -71,4 +72,4 @@ function repeat(times, action) {
   repeat(3, (i) => show("D" + (i + 1), "round " + i));
    
   setTimeout(() => show("D4", "this runs later"), 1000);
-  show("D5", "this runs first");
+  show("D5", "this runs first"); 
