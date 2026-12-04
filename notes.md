@@ -21,4 +21,10 @@ JSON.parse produced a SyntaxError because JSON requires double quotes around pro
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
 JSON.stringify() converts an object into a JSON string so it can be stored in localStorage. JSON.parse() converts that string back into a JavaScript object when we retrieve it.
  <!-- Test backup tools"> 
- 
+ ## Storage and security
+
+1. The hostile record did not appear because loadRecords() validates each record before displaying it. The invalid course value was rejected.
+
+2. The two defences were validating data when loading it and using textContent instead of innerHTML. These prevent invalid records and stop user input from being treated as HTML.
+
+3. Client-side validation alone is never enough because users can bypass it. The server must also validate data before accepting or storing it.
