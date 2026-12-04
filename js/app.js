@@ -4,7 +4,7 @@ const emptyMessage = document.querySelector("#empty-message");
 const courseSelect = document.querySelector("#filter-course");
 const sortSelect = document.querySelector("#sort-by");
  
-let records = [...sampleData];          // a copy, so sampleData never changes
+let records = loadRecords() ?? [...sampleData];
 const view = { course: "all", sort: "newest" };
 // ---------- Filtering and sorting ----------
 const sorters = {
@@ -147,6 +147,7 @@ form.addEventListener("submit", (event) => {
     date: data.date,
   });
  
+  saveRecords(records);
   form.reset();
   formMessage.textContent = "Record added.";
   render();
