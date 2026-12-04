@@ -20,3 +20,5 @@ The ?? operator is better when we want to use a default value only if the value 
 JSON.parse produced a SyntaxError because JSON requires double quotes around property names and string values.
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
 JSON.stringify() converts an object into a JSON string so it can be stored in localStorage. JSON.parse() converts that string back into a JavaScript object when we retrieve it.
+ <!-- Test backup tools"> 
+ 
