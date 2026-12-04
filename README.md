@@ -20,4 +20,4 @@ HTML5, CSS3 and JavaScript. No frameworks.
 Kaniz Fatima, Roll No. 24L-0069
 ## Live Site
 
-https://YOUR-USERNAME.github.io/cit331-lab5-marks-tracker/
+https://KanizFatima69.github.io/cit331-lab5-marks-tracker/
