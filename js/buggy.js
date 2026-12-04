@@ -2,58 +2,65 @@
 // The tests are at the bottom. Edit only the functions above the line.
  
 // Bug 1
-const double = (n) => { n * 2 };
+const double = (n) => { return n * 2; };
  
 // Bug 2
 function sortNumbers(numbers) {
-  return [...numbers].sort();
-}
- 
-// Bug 3
-function isPass(percentage) {
-  return percentage > 50;
-}
- 
-// Bug 4
-function total(numbers) {
-  let sum = 0;
-  for (let i = 0; i <= numbers.length; i++) {
-    sum += numbers[i];
+    return [...numbers].sort((a, b) => a - b);
   }
-  return sum;
-}
- 
-// Bug 5
-function average(numbers) {
-  return numbers.reduce((sum, n) => sum + n) / numbers.length;
-}
- 
-// Bug 6
-function removeId(list, id) {
-  return list.filter(item => item.id = id);
-}
- 
-// Bug 7
-function cheapNames(items) {
-  return items.filter(i => i.price < 100).forEach(i => i.name);
-}
- 
-// Bug 8
-function withMarks(record, marks) {
-  const copy = record;
-  copy.obtained = marks;
-  return copy;
-}
- 
-// Bug 9
-function parseOrEmpty(text) {
-  return JSON.parse(text);
-}
- 
-// Bug 10
-function isCourseCode(code) {
-  return /[A-Z]{3}\d{3}/.test(code);
-}
+   // Bug 3
+  function isPass(percentage) {
+    return percentage >= 50;
+  }
+  
+  // Bug 4
+  function total(numbers) {
+    let sum = 0;
+    for (let i = 0; i < numbers.length; i++) {
+      sum += numbers[i];
+    }
+    return sum;
+  }
+  
+  // Bug 5
+  function average(numbers) {
+    if (numbers.length === 0) return 0;
+    return numbers.reduce((sum, n) => sum + n, 0) / numbers.length;
+  }
+  
+  // Bug 6
+  function removeId(list, id) {
+    return list.filter(item => item.id !== id);
+  }
+  
+  // Bug 7
+  function cheapNames(items) {
+    return items
+      .filter(i => i.price < 100)
+      .map(i => i.name);
+  }
+  
+  // Bug 8
+  function withMarks(record, marks) {
+    const copy = { ...record };
+    copy.obtained = marks;
+    return copy;
+  }
+  
+  // Bug 9
+  function parseOrEmpty(text) {
+    try {
+      return JSON.parse(text);
+    } catch (error) {
+      return [];
+    }
+  }
+  
+  // Bug 10
+  function isCourseCode(code) {
+    return /^[A-Z]{3}\d{3}$/.test(code);
+  }
+  
  
 // ---------------- Tests: do not edit below this line ----------------
 const tests = [

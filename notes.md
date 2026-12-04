@@ -28,3 +28,18 @@ JSON.stringify() converts an object into a JSON string so it can be stored in lo
 2. The two defences were validating data when loading it and using textContent instead of innerHTML. These prevent invalid records and stop user input from being treated as HTML.
 
 3. Client-side validation alone is never enough because users can bypass it. The server must also validate data before accepting or storing it.
+
+## Bug log (Task 7)
+
+| # | Symptom (what I saw) | Cause | Fix |
+|---|----------------------|-------|-----|
+| 1 | double returned undefined | Missing return statement | Added return |
+| 2 | Numbers sorted incorrectly | Default sort behavior | Added numeric comparator |
+| 3 | 50% was not passing | Wrong comparison operator | Changed > to >= |
+| 4 | Total gave incorrect result | Loop ran one extra time | Changed <= to < |
+| 5 | Average of empty array caused error | Reduce had no initial value | Added empty check and initial value |
+| 6 | Wrong records were removed | Assignment used instead of comparison | Used !== |
+| 7 | Cheap names were not returned | forEach does not return an array | Used map |
+| 8 | Original record was modified | Same object reference was used | Used spread operator |
+| 9 | Invalid JSON caused an error | No error handling | Added try...catch |
+| 10 | Invalid course code was accepted | Regex was not anchored | Added ^ and $ |
